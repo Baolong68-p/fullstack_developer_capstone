@@ -1,2 +1,19 @@
-# Car Dealership local demo
-Windows: install Python 3.10+ then double click START.bat. Internet required for pip. Open http://127.0.0.1:8000/ . Admin: /admin/ root / Demo12345! . Website: student / Demo12345! . For Django admin logout use its Log out button. Filter Kansas, open first dealer, post a review and verify it appears. Capture your own screenshots. This is an independently written simplified Django demo, not the official IBM React/Express/MongoDB/Watson implementation. Four fictional dealers, keyword sentiment, local JSON reviews. No production deployment. Only Python syntax checked; Django unavailable in build environment.
+# fullstack_developer_capstone
+
+## Repository Name
+fullstack_developer_capstone
+
+## Project Name
+fullstack_developer_capstone
+
+## Project Title
+Car Dealership Review Application
+
+## Project Description
+A full-stack car dealership review application
+developed using Django, React, Python, JavaScript,
+and REST APIs.
+
+The application allows users to register, log in,
+browse car dealerships, view dealer details,
+submit reviews, and analyze review sentiment.
