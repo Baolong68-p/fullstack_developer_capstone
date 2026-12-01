@@ -2,64 +2,136 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us - Best Cars Dealership</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/bootstrap.min.css">
 </head>
+
 <body>
 
-<nav class="navbar navbar-expand navbar-dark bg-dark">
-    <div class="container">
-        <a class="navbar-brand" href="/">Best Cars Dealership</a>
-        <div class="navbar-nav">
-            <a class="nav-link" href="/">Home</a>
-            <a class="nav-link active" href="/about/">About Us</a>
-            <a class="nav-link" href="/contact/">Contact Us</a>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <h2 class="navbar-brand">Best Cars Dealership</h2>
+
+            <div class="navbar-nav">
+                <a class="nav-link" href="/">Home</a>
+                <a class="nav-link active" href="/about">About Us</a>
+                <a class="nav-link" href="/contact">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+
+        <div class="text-center mb-5">
+            <h1>About Us</h1>
+
+            <p>
+                Welcome to Best Cars dealership, home to the best
+                cars in North America. We sell domestic and
+                imported cars at reasonable prices.
+            </p>
+
+            <p>
+                Our mission is to provide high-quality vehicles,
+                excellent customer service, and a reliable
+                car-buying experience for every customer.
+            </p>
+        </div>
+
+        <h2 class="text-center mb-4">Our Team</h2>
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img
+                        src="https://randomuser.me/api/portraits/men/32.jpg"
+                        class="card-img-top"
+                        alt="John Smith"
+                    >
+
+                    <div class="card-body">
+                        <h4>John Smith</h4>
+                        <h5>Chief Executive Officer</h5>
+
+                        <p>
+                            John manages dealership operations
+                            and business development.
+                        </p>
+
+                        <p>
+                            Email:
+                            <a href="mailto:john@example.com">
+                                john@example.com
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img
+                        src="https://randomuser.me/api/portraits/women/44.jpg"
+                        class="card-img-top"
+                        alt="Emily Johnson"
+                    >
+
+                    <div class="card-body">
+                        <h4>Emily Johnson</h4>
+                        <h5>Sales Manager</h5>
+
+                        <p>
+                            Emily helps customers find suitable
+                            vehicles at competitive prices.
+                        </p>
+
+                        <p>
+                            Email:
+                            <a href="mailto:emily@example.com">
+                                emily@example.com
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img
+                        src="https://randomuser.me/api/portraits/men/75.jpg"
+                        class="card-img-top"
+                        alt="Michael Brown"
+                    >
+
+                    <div class="card-body">
+                        <h4>Michael Brown</h4>
+                        <h5>Customer Service Manager</h5>
+
+                        <p>
+                            Michael provides customer support
+                            and ensures customer satisfaction.
+                        </p>
+
+                        <p>
+                            Email:
+                            <a href="mailto:michael@example.com">
+                                michael@example.com
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </div>
-</nav>
 
-<div class="container mt-5">
-    <h1>About Us</h1>
-    <p>Welcome to Best Cars Dealership. We provide quality vehicles and excellent customer service.</p>
-
-    <div class="row">
-        <div class="col-md-4">
-            <div class="card">
-                <img src="https://randomuser.me/api/portraits/men/32.jpg" class="card-img-top" alt="James Wilson">
-                <div class="card-body">
-                    <h4>James Wilson</h4>
-                    <h5>General Manager</h5>
-                    <p>Responsible for dealership operations and customer satisfaction.</p>
-                    <p>james@example.com</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card">
-                <img src="https://randomuser.me/api/portraits/women/44.jpg" class="card-img-top" alt="Emily Johnson">
-                <div class="card-body">
-                    <h4>Emily Johnson</h4>
-                    <h5>Sales Manager</h5>
-                    <p>Helps customers find the best vehicles for their needs.</p>
-                    <p>emily@example.com</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card">
-                <img src="https://randomuser.me/api/portraits/men/52.jpg" class="card-img-top" alt="Michael Brown">
-                <div class="card-body">
-                    <h4>Michael Brown</h4>
-                    <h5>Service Manager</h5>
-                    <p>Manages vehicle maintenance and technical support.</p>
-                    <p>michael@example.com</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
+    <footer class="text-center bg-light p-3 mt-4">
+        <p>Best Cars Dealership - All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
