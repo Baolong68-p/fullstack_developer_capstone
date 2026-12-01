@@ -2,50 +2,103 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us - Best Cars Dealership</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/bootstrap.min.css">
 </head>
+
 <body>
 
-<nav class="navbar navbar-expand navbar-dark bg-dark">
-    <div class="container">
-        <a class="navbar-brand" href="/">Best Cars Dealership</a>
-        <div class="navbar-nav">
-            <a class="nav-link" href="/">Home</a>
-            <a class="nav-link" href="/about/">About Us</a>
-            <a class="nav-link active" href="/contact/">Contact Us</a>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <h2 class="navbar-brand">Best Cars Dealership</h2>
+
+            <div class="navbar-nav">
+                <a class="nav-link" href="/">Home</a>
+                <a class="nav-link" href="/about">About Us</a>
+                <a class="nav-link active" aria-current="page" href="/contact">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+
+        <h1 class="text-center mb-4">Contact Us</h1>
+
+        <p class="text-center">
+            Welcome to Best Cars Dealership. Please contact us
+            for information about our vehicles, sales, services,
+            and customer support.
+        </p>
+
+        <div class="row mt-4">
+
+            <div class="col-md-6">
+                <img
+                    src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800"
+                    class="img-fluid rounded"
+                    alt="Customer Service Representative"
+                >
+            </div>
+
+            <div class="col-md-6">
+
+                <h3>Best Cars Dealership</h3>
+
+                <p>
+                    <strong>Address:</strong>
+                    123 Main Street, Wichita, Kansas, USA
+                </p>
+
+                <p>
+                    <strong>Phone:</strong>
+                    +1 (316) 555-0100
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:contact@example.com">
+                        contact@example.com
+                    </a>
+                </p>
+
+                <hr>
+
+                <h4>Customer Support</h4>
+
+                <p>
+                    Contact our customer service team:
+                    <a href="mailto:support@example.com">
+                        support@example.com
+                    </a>
+                </p>
+
+                <h4>Sales Department</h4>
+
+                <p>
+                    Contact our sales team:
+                    <a href="mailto:sales@example.com">
+                        sales@example.com
+                    </a>
+                </p>
+
+                <h4>Business Hours</h4>
+
+                <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                <p>Saturday: 9:00 AM - 4:00 PM</p>
+                <p>Sunday: Closed</p>
+
+            </div>
         </div>
     </div>
-</nav>
 
-<div class="container mt-5">
-    <h1>Contact Us</h1>
-    <p>Contact Best Cars Dealership for sales, services and customer support.</p>
-
-    <div class="row">
-        <div class="col-md-6">
-            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7"
-                 class="img-fluid rounded" alt="Car dealership">
-        </div>
-
-        <div class="col-md-6">
-            <h3>Best Cars Dealership</h3>
-            <p><strong>Address:</strong> 120 Main St, Wichita, Kansas 67202</p>
-            <p><strong>Phone:</strong> +1 316-555-0100</p>
-            <p><strong>Email:</strong> contact@example.com</p>
-
-            <h4>Sales Department</h4>
-            <p>sales@example.com</p>
-
-            <h4>Customer Support</h4>
-            <p>support@example.com</p>
-
-            <h4>Business Hours</h4>
-            <p>Monday - Saturday: 9:00 AM - 6:00 PM</p>
-            <p>Sunday: Closed</p>
-        </div>
-    </div>
-</div>
+    <footer class="text-center bg-light p-3 mt-5">
+        <p>Best Cars Dealership - All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
